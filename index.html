@@ -1,9 +1,10 @@
+html
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kauã Barros | Analista de Dados Júnior</title>
+<title>Kauã Barros | Analytics Engineer & Analista de Dados</title>
 <style>
   /* RESET BÁSICO */
   * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
@@ -25,7 +26,7 @@
   section h2 { font-size: 2rem; margin-bottom: 20px; color: #0d253f; border-bottom: 3px solid #007acc; display: inline-block; padding-bottom: 5px; }
 
   /* SOBRE MIM */
-  .about p { font-size: 1rem; color:#555; }
+  .about p { font-size: 1rem; color:#555; margin-bottom: 12px; }
 
   /* HABILIDADES */
   .skills ul { list-style: none; display: flex; flex-wrap: wrap; gap: 15px; }
@@ -39,12 +40,13 @@
   .timeline li p { color:#555; font-size:0.95rem; }
 
   /* PORTFÓLIO - CARDS */
-  .projects-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
-  .project-card { background:#fff; border-radius:8px; box-shadow:0 6px 15px rgba(0,0,0,0.1); overflow:hidden; transition: transform 0.3s, box-shadow 0.3s; }
+  .projects-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+  .project-card { background:#fff; border-radius:8px; box-shadow:0 6px 15px rgba(0,0,0,0.1); overflow:hidden; transition: transform 0.3s, box-shadow 0.3s; display:flex; flex-direction:column; justify-content:space-between; }
   .project-card:hover { transform: translateY(-5px); box-shadow:0 10px 25px rgba(0,0,0,0.15); }
-  .project-card img { width:100%; height:180px; object-fit:cover; }
-  .project-card h3 { margin:15px; color:#0d253f; }
+  .project-card img { width:100%; height:180px; object-fit:cover; border-bottom: 1px solid #eee; }
+  .project-card h3 { margin:15px 15px 10px 15px; color:#0d253f; font-size:1.15rem; }
   .project-card p { margin:0 15px 15px 15px; color:#555; font-size:0.95rem; }
+  .project-links { margin: 0 15px 15px 15px; display: flex; gap: 15px; font-weight: bold; }
 
   /* CONTATO */
   .contact p { margin-bottom:10px; }
@@ -66,23 +68,26 @@
 
 <header>
   <h1>Kauã Barros</h1>
-  <h2>Analista de Dados Júnior</h2>
+  <h2>Analytics Engineer & Analista de Dados | SQL · Python · dbt · Power BI · AWS</h2>
 </header>
 
 <section class="about">
   <h2>Sobre mim</h2>
-  <p>Analista de Dados em formação, com base sólida em Python, SQL, Excel e Power BI, focado em coleta, tratamento, análise e visualização de dados para apoiar decisões de negócio. Experiência prática com manipulação de dados, integração de APIs e automação de processos. Perfil analítico, organizado e orientado a resultados.</p>
+  <p>Estudante de Ciência de Dados (UNINTER) com formação técnica em Desenvolvimento de Sistemas e experiência prática em desenvolvimento web remoto.</p>
+  <p>Utilizo minha base em engenharia de software e programação para atuar na ponte entre a engenharia e a análise de dados, com foco em <strong>Analytics Engineering</strong> e <strong>Data Analytics</strong>. Tenho experiência na construção de pipelines End-to-End, modelagem dimensional (Star Schema), qualidade de dados e dashboards executivos para apoiar decisões de negócio com escala.</p>
 </section>
 
 <section class="skills">
   <h2>Habilidades</h2>
   <ul>
-    <li>Python (pandas, numpy)</li>
-    <li>SQL</li>
-    <li>AWS (fundamentos)</li>
-    <li>Excel (tabelas dinâmicas, funções, dashboards)</li>
-    <li>Power BI (modelagem, DAX básico, visualizações)</li>
-    <li>Limpeza e análise exploratória (EDA)</li>
+    <li>SQL Avançado (Window Functions, CTEs)</li>
+    <li>dbt Core (Incrementais, Snapshots SCD2, Macros)</li>
+    <li>Python (Pandas, PyArrow, Boto3, Scikit-Learn)</li>
+    <li>Modelagem Dimensional (Star Schema)</li>
+    <li>PostgreSQL & DuckDB</li>
+    <li>AWS & Data Lakes (S3 / Parquet)</li>
+    <li>CI/CD (Git, GitHub Actions & Pages)</li>
+    <li>Power BI & DAX</li>
   </ul>
 </section>
 
@@ -90,12 +95,12 @@
   <h2>Formação</h2>
   <ul class="timeline">
     <li>
-      <h3>EEEP Dr. Salomão (2022-2024)</h3>
-      <p>Desenvolvimento de Sistemas</p>
+      <h3>UNINTER Centro Universitário Internacional (2025 - 2027)</h3>
+      <p>Tecnologia em Ciência de Dados</p>
     </li>
     <li>
-      <h3>Uninter (2025-2027)</h3>
-      <p>Ciência de Dados</p>
+      <h3>EEEP Dr. Salomão Alves de Moura (2022 - 2024)</h3>
+      <p>Técnico em Desenvolvimento de Sistemas</p>
     </li>
   </ul>
 </section>
@@ -108,7 +113,7 @@
       <p>Manipulação e organização de dados para sistemas web, integração de APIs, criação de interfaces orientadas a dados e versionamento com Git.</p>
     </li>
     <li>
-      <h3>Projetos Freelancer (2024-2025)</h3>
+      <h3>Projetos Freelancer (2024 - 2025)</h3>
       <p>Desenvolvimento de sistemas, dashboards e relatórios para apoio à tomada de decisão, aplicação de boas práticas e otimização de performance.</p>
     </li>
   </ul>
@@ -117,24 +122,44 @@
 <section class="portfolio">
   <h2>Portfólio</h2>
   <div class="projects-grid">
-    <!-- Card do Projeto 1: Power BI -->
+    <!-- Card do Projeto 1: Monitoramento Cambial (End-to-End) -->
     <div class="project-card">
-      <img src="Captura de tela 2025-12-15 114414.png" alt="Projeto Power BI">
-      <h3>Projetos Power BI</h3>
-      <p>Dashboards e análises interativas criadas no Power BI para explorar dados e gerar insights estratégicos.</p>
-      <p><a href="https://drive.google.com/drive/folders/1J3NX8isDgvzrnHafpbfqTqNKDG601W4T?usp=sharing" target="_blank">Ver projeto</a></p>
+      <div>
+        <img src="https://raw.githubusercontent.com/KauaNasci/financial-analytics-engineering/main/docs/images/dashboard_preview.png" alt="Pipeline End-to-End Monitoramento Cambial">
+        <h3>Pipeline End-to-End: Monitoramento Cambial (USD/BRL)</h3>
+        <p>Ingestão via API em Python (Parquet/S3), banco PostgreSQL em nuvem, dbt Core (modelos incrementais, Data Contracts, Snapshots SCD Type 2), CI/CD com GitHub Actions e Power BI.</p>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/KauaNasci/financial-analytics-engineering" target="_blank">Código (GitHub)</a>
+        <a href="https://kauanasci.github.io/financial-analytics-engineering/" target="_blank">dbt Docs</a>
+      </div>
     </div>
 
-    <!-- Card do Projeto 2: Python -->
+    <!-- Card do Projeto 2: E-Commerce Olist -->
     <div class="project-card">
-      <img src="Captura de tela 2025-12-15 113624.png" alt="Projeto Python">
-      <h3>House Prices Project</h3>
-      <p>Projeto em Python para análise de preços de imóveis, limpeza e modelagem de dados, visualizações e insights.</p>
-      <p><a href="https://github.com/KauaNasci/House-Prices-Project" target="_blank">Ver projeto</a></p>
+      <div>
+        <img src="Captura de tela 2025-12-15 114414.png" alt="Pipeline Analytics Engineering Olist">
+        <h3>Analytics Engineering & BI — E-Commerce Olist</h3>
+        <p>Pipeline completo com SQL, dbt Core e DuckDB estruturado em camadas (Staging, Intermediate, Marts / Star Schema) com testes automatizados e painel em Power BI (96 mil pedidos).</p>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/KauaNasci/olist-dbt-analytics" target="_blank">Código (GitHub)</a>
+      </div>
+    </div>
+
+    <!-- Card do Projeto 3: Churn Bancário -->
+    <div class="project-card">
+      <div>
+        <img src="Captura de tela 2025-12-15 113624.png" alt="Previsão de Churn Bancário">
+        <h3>Previsão de Churn Bancário (Machine Learning)</h3>
+        <p>Pipeline em Python (Pandas, Scikit-Learn) com tratamento de desbalanceamento de classes (Random Forest) para identificar clientes em risco de evasão e os principais fatores de retenção.</p>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/KauaNasci/Churn-bank" target="_blank">Código (GitHub)</a>
+      </div>
     </div>
   </div>
 </section>
-
 
 <section class="certifications">
   <h2>Certificações</h2>
@@ -146,16 +171,18 @@
 
 <section class="contact">
   <h2>Contato</h2>
+  <p>Localização: Fortaleza, Ceará, Brasil</p>
   <p>Telefone: +55 (85) 99424-6104</p>
   <p>Email: <a href="mailto:kauabarros238@gmail.com">kauabarros238@gmail.com</a></p>
-  <p>LinkedIn: <a href="#">linkedin.com/in/seulinkedin</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/kau%C3%A3-barros-7886872b8/" target="_blank">linkedin.com/in/kaua-barros</a></p>
   <p>GitHub: <a href="https://github.com/KauaNasci" target="_blank">github.com/KauaNasci</a></p>
   <p>Idiomas: Inglês (intermediário), Espanhol (intermediário)</p>
 </section>
 
 <footer>
-  &copy; 2025 Kauã Barros
+  &copy; 2026 Kauã Barros
 </footer>
 
 </body>
 </html>
+Use o código com cuidado.
